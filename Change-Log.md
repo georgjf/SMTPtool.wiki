@@ -1,4 +1,4 @@
-v4
+v4.0 - 20/08/2016
 
 - delete all attachments at once JULIE
 - drag&drop support for attachments and mails MICKEY
@@ -9,7 +9,7 @@ v4
 - check online for new version
 
 
-v3
+v3.0 - 25/04/2016
 
 - New feature: SMTP console connection
 - Multiple connections (separate connection per thread)
@@ -18,14 +18,14 @@ v3
 - Improved exception handling
 
 
-v2
+v2.0 - 12/01/2016
 
 - Persistent parameter
 - Ping server
 - Exception handling for wrong parameter
 - Loading feedback
 
-v1
+v1.0 - 29/12/2015
 
 - Basic mail sending
 - Add/Revome attachments via single- or multiselect
