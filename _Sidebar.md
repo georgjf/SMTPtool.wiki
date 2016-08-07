@@ -1,0 +1,1 @@
+[ChangeLog](https://github.com/georgjf/SMTPtool/wiki/Change-Log)
