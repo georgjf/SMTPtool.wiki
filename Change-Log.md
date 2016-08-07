@@ -1,3 +1,5 @@
+
+
 v4.0 - 20/08/2016
 
 - delete all attachments at once JULIE
@@ -9,6 +11,7 @@ v4.0 - 20/08/2016
 - check online for new version
 
 
+
 v3.0 - 25/04/2016
 
 - New feature: SMTP console connection
@@ -18,12 +21,14 @@ v3.0 - 25/04/2016
 - Improved exception handling
 
 
+
 v2.0 - 12/01/2016
 
 - Persistent parameter
 - Ping server
 - Exception handling for wrong parameter
 - Loading feedback
+
 
 v1.0 - 29/12/2015
 
