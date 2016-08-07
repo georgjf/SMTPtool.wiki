@@ -2,14 +2,14 @@
 
 v4.0 - 20/08/2016
 
+- New feature: Remail
 - delete all attachments at once JULIE
 - drag&drop support for attachments and mails MICKEY
 - RSET added to quick command buttons in SMTP session window
 - convert qa to eml
-- Remail
 - support for empty senders
 - check online for new version
-
+- Improved exception handling
 
 
 v3.0 - 25/04/2016
