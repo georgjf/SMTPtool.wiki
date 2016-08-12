@@ -7,11 +7,11 @@ To import a message into one of the mailboxes there are two options:
 
 The following shortcuts are supported:
 
-**Enter** - open mail
-Ctrl + C - copy mail
-Ctrl + V - paste mail
-F2 - rename mail
-Del - delete mail / folder
+* **Enter** - open mail
+* **Ctrl + C** - copy mail
+* **Ctrl + V** - paste mail
+* **F2** - rename mail
+* **Del** - delete mail / folder
 
 
 
