@@ -7,7 +7,7 @@ To import a message into one of the mailboxes there are two options:
 
 The following shortcuts are supported:
 
-Enter - open mail
+**Enter** - open mail
 Ctrl + C - copy mail
 Ctrl + V - paste mail
 F2 - rename mail
