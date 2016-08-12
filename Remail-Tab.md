@@ -4,3 +4,14 @@ To import a message into one of the mailboxes there are two options:
 * Drag&drop a .eml file from anywhere into the Remail Tab
 * Copy&paste a .eml file into one of the mailbox folders in Explorer
 
+
+The following shortcuts are supported:
+
+Enter - open mail
+Ctrl + C - copy mail
+Ctrl + V - paste mail
+F2 - rename mail
+Del - delete mail / folder
+
+
+
