@@ -13,5 +13,5 @@ The following shortcuts are supported:
 * **F2** - rename mail
 * **Del** - delete mail / folder
 
-
+![](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/remailTab.PNG)
 
