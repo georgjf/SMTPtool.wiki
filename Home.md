@@ -8,7 +8,7 @@
 [SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
 
-The last ten values you are using the drop down lists for server, from addresses, to addresses are consistently among all tabs and are stored in the file _config.xml_ in the main directory.
+The last ten values you are using the drop down lists for server, from addresses, to addresses are consistent among all tabs and are stored in the file _config.xml_ in the main directory. The changes are written as soon as as a message is sent out or a connection to a server is established.
 
 If you are interested in the development path of the tool have a look at the [change log](https://github.com/georgjf/SMTPtool/wiki/Change-Log).
 
