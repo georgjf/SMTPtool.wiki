@@ -8,6 +8,6 @@
 [SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
 
-Storing the last ten entries in the dropdown lists for server, from addresses, to addresses.
+The last ten values you are using the drop down lists for server, from addresses, to addresses are consistently among all tabs and are stored in the file config.xml in the main directory.
 
 
