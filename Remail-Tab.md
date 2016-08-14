@@ -1,4 +1,6 @@
 
+![](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/remailTab.PNG)
+
 To import a message into one of the mailboxes there are two options:
 
 * Drag&drop a .eml file from anywhere into the Remail Tab
@@ -13,5 +15,5 @@ The following shortcuts are supported:
 * **F2** - rename mail
 * **Del** - delete mail / folder
 
-![](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/remailTab.PNG)
+
 
