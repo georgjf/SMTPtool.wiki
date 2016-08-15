@@ -9,13 +9,13 @@ Change, add or remove headers.
 
 To save your changes to the message simply hit the Save button.
 
+## Import messages
+
 ## Copy messages
 
 ## Delete messages
 
 ## Rename messages
-
-## Import messages
 
 ## Open messages
 
