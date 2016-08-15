@@ -1,11 +1,12 @@
 # Welcome to the SMTP Test tool wiki!
 
+The tool is currently divided into three tabs to divide the different functions:
 
-[Simple Mail Tab](https://github.com/georgjf/SMTPtool/wiki/Simple-Mail-Tab)
+* [Simple Mail Tab](https://github.com/georgjf/SMTPtool/wiki/Simple-Mail-Tab)
 
-[Remail Tab](https://github.com/georgjf/SMTPtool/wiki/Remail-Tab)
+* [Remail Tab](https://github.com/georgjf/SMTPtool/wiki/Remail-Tab)
 
-[SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
+* [SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
 
 The last ten values you are using the drop down lists for server, from addresses, to addresses are consistent among all tabs and are stored in the file _config.xml_ in the main directory. The changes are written as soon as as a message is sent out or a connection to a server is established.
