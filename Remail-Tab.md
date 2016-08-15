@@ -1,6 +1,12 @@
 
 ## Edit messages
 
+## Copy messages
+
+## Delete messages
+
+## Rename messages
+
 ## Import messages
 
 To import a message into one of the mailboxes there are two options:
