@@ -8,6 +8,7 @@ If the server is available the message will be delivered immediately.
 
 ## Attachments
 
+
 Drag&Drop a file into this tab and it will be automatically added as attachment.
 
 ## Multiple messages
@@ -17,6 +18,9 @@ If you want to put a heavier load on the server you can increase the number of t
 
 The messages will then be sent concurrently in multiple threads. 
 Number of messages of 10 and number of threads 10 will result in 100 messages being sent out to the server.
+
+## Server availability
+
 
 System.Net.Mail
 
