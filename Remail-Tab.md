@@ -29,7 +29,7 @@ The following keyboard shortcuts are currently supported:
 
 * **Enter** - open selected message in the default Email program
 * **Ctrl + C** - copy selected message
-* **Ctrl + V** - paste message into selected folder
+* **Ctrl + V** - paste copied message into selected folder
 * **F2** - rename selected message
 * **Del** - delete selected message / folder
 
