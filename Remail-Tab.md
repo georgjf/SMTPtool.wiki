@@ -21,11 +21,11 @@ To import a message into one of the mailboxes there are two options:
 
 The following shortcuts are supported:
 
-* **Enter** - open mail
-* **Ctrl + C** - copy mail
-* **Ctrl + V** - paste mail
-* **F2** - rename mail
-* **Del** - delete mail / folder
+* **Enter** - open selected message in the default Email program
+* **Ctrl + C** - copy selected message
+* **Ctrl + V** - paste message into selected folder
+* **F2** - rename selected message
+* **Del** - delete selected message / folder
 
 ## Preview
 
