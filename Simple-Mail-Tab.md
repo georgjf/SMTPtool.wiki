@@ -10,12 +10,12 @@ If the server is available the message will be delivered immediately.
 Drag&Drop a file into this tab and it will be automatically added as attachment.
 
 ## Multiple messages
-To send the message multiple times simply increase the number of messages field.
+To send the message multiple times simply increase the number of messages counter.
 
-If you want to put a heavier load on the server you can increase the number of threads.
+If you want to put a heavier load on the server you can increase the number of threads as well.
 
-The messages will then be sent concurrently in multiple threads. 
-Number of messages of 10 and number of threads 10 will result in 100 messages being sent out to the server.
+The message will then be sent multiple times concurrently in multiple threads. 
+A number of messages of 10 and number of threads of 10 will result in 100 messages being sent out to the server.
 
 ## Server availability
 
