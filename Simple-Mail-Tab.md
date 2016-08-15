@@ -5,8 +5,7 @@ If the server is available the message will be delivered immediately.
 
 ## Attachments
 
-
-Drag&Drop a file into this tab and it will be automatically added as attachment.
+Use the buttons the add and remove attachments. Alternatively you can also drag&drop a file into this tab and it will be automatically added as attachment.
 
 ## Multiple messages
 To send the message multiple times simply increase the number of messages counter.
