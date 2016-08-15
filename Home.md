@@ -3,11 +3,8 @@
 The tool is currently divided into three tabs to divide the different functions:
 
 * [Simple Mail Tab](https://github.com/georgjf/SMTPtool/wiki/Simple-Mail-Tab)
-![Simple Mail Tab](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/SimpleMailTab_small.png)
-
 
 * [Remail Tab](https://github.com/georgjf/SMTPtool/wiki/Remail-Tab)
-![Remail Tab](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/remailTab_small.PNG)
 
 * [SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
