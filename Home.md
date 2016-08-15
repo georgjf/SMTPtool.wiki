@@ -9,6 +9,8 @@ To find out more about each function have a look at the corresponding wiki pages
 
 * [SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
+## Shared features among all tabs
+
 The last ten values you are using in the drop down lists for server, from address, to address are consistent among all tabs and are stored in the file _config.xml_ in the main directory. The changes are written as soon as as a message is sent out or a connection to a server is established.
 
 
