@@ -11,6 +11,11 @@ To save your changes to the message simply hit the Save button.
 
 ## Import messages
 
+You have two options to import your own .eml messages into one of the mailboxes:
+
+* Drag&drop a .eml file from anywhere into the Remail Tab
+* Copy&paste a .eml file into one of the mailbox folders in an Explorer window
+
 ## Copy messages
 
 ## Delete messages
@@ -18,11 +23,6 @@ To save your changes to the message simply hit the Save button.
 ## Rename messages
 
 ## Open messages
-
-To import a message into one of the mailboxes there are two options:
-
-* Drag&drop a .eml file from anywhere into the Remail Tab
-* Copy&paste a .eml file into one of the mailbox folders in an Explorer window
 
 ## Filewatcher
 
