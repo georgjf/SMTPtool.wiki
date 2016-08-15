@@ -20,7 +20,7 @@ If you are not sure the host name or the IP are correct just hit the Ping server
 
 ## Save message for later
 
-
+To keep a composed message as template for later use tick the checkbox Save in Outbox. When hitting sent the message will also be saved on the hard disk in the Outbox mailbox and is available for editing or remailing in the ![Remail Tab](https://github.com/georgjf/SMTPtool/wiki/Remail-Tab).
 
 ## Preview
 
