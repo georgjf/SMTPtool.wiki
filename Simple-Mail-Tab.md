@@ -26,4 +26,3 @@ As long ICMP is enabled on the server it will quickly tell you if there is a ser
 
 ![Simple Mail Tab](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/simpleMailTab.PNG)
 
-System.Net.Mail
