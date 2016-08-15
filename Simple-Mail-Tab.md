@@ -1,11 +1,16 @@
+## Quick and dirty
+
 The **quickest** and **easiest** way to send a message.
 
 Just type in the host name or the IP of the SMTP server, choose a From and To address and click on send.
 
 If the server is available the message will be delivered immediately. 
 
+## Attachments
+
 Drag&Drop a file into this tab and it will be automatically added as attachment.
 
+## Multiple messages
 To send the message multiple times simply increase the number of messages field.
 
 If you want to put a heavier load on the server you can increase the number of threads.
