@@ -11,7 +11,6 @@ Use the buttons the add and remove attachments. Alternatively you can also drag&
 To send the message multiple times simply increase the number of messages counter.
 
 If you want to put a heavier load on the server you can increase the number of threads as well.
-
 The message will then be sent multiple times concurrently in multiple threads. 
 A number of messages of 10 and number of threads of 10 will result in 100 messages being sent out to the server.
 
