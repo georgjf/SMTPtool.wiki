@@ -4,6 +4,11 @@ Select a message from the one of the mailboxes, type in the host name or the IP 
 
 ## Edit messages
 
+Select one 
+Change, add or remove headers.
+
+To save your changes to the message simply hit the Save button.
+
 ## Copy messages
 
 ## Delete messages
