@@ -1,3 +1,6 @@
+## Remail messages
+
+Select a message from the one of the mailboxes, type in the host name or the IP of the SMTP server, choose a From and To address and hit Remail. The log in the bottom of the tab will give you some feedback.
 
 ## Edit messages
 
