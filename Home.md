@@ -23,3 +23,5 @@ If you are interested in the development path of the project have a look at the 
 
 The STARTTLS and TLS in general are currently not supported. Sending a STARTTLS command will terminate the TCP session.
 
+Currently messages in EML format can only be saved, imported and edited.
+
