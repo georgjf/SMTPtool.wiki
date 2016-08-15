@@ -19,6 +19,10 @@ To import a message into one of the mailboxes there are two options:
 * Drag&drop a .eml file from anywhere into the Remail Tab
 * Copy&paste a .eml file into one of the mailbox folders in an Explorer window
 
+## Filewatcher
+
+Changes to any .eml files within one of the mailboxes are monitored. If you add, edit or delete an .eml in Explorer it will be automatically updated inside the tool as well.
+
 ## Keyboard shortcuts
 
 The following shortcuts are supported:
