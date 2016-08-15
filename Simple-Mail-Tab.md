@@ -1,4 +1,4 @@
-The quickest and easiest way to send a message.
+The **quickest** and **easiest** way to send a message.
 
 Just type in the host name or the IP of the SMTP server, choose a From and To address and click on send.
 
@@ -11,6 +11,7 @@ To send the message multiple times simply increase the number of messages field.
 If you want to put a heavier load on the server you can increase the number of threads.
 
 The messages will then be sent concurrently in multiple threads. 
+Number of messages of 10 and number of threads 10 will result in 100 messages sent to the server.
 
 System.Net.Mail
 
