@@ -14,7 +14,7 @@ The last ten values you are using in the drop down lists for server, from addres
 
 ## Change log
 
-If you are interested in the development path of the tool have a look at the [change log](https://github.com/georgjf/SMTPtool/wiki/Change-Log).
+If you are interested in the development path of the project have a look at the [change log](https://github.com/georgjf/SMTPtool/wiki/Change-Log).
 
 
 ## Limitations
