@@ -1,6 +1,7 @@
 # Welcome to the SMTP Test Tool wiki!
 
-The tool is currently divided into three tabs to divide the different functions:
+The tool is currently divided into three tabs to divide the different functions. 
+To find out more about each function have a look at the corresponding wiki pages:
 
 * [Simple Mail Tab](https://github.com/georgjf/SMTPtool/wiki/Simple-Mail-Tab)
 
