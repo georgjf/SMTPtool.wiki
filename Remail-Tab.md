@@ -12,6 +12,8 @@ Select a message from the one of the mailboxes, type in the host name or the IP 
 
 ## Import messages
 
+## Open messages
+
 To import a message into one of the mailboxes there are two options:
 
 * Drag&drop a .eml file from anywhere into the Remail Tab
