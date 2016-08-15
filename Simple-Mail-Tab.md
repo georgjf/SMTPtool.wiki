@@ -17,6 +17,7 @@ A number of messages of 10 and number of threads of 10 will result in 100 messag
 ## Server availability
 
 If you are not sure the host name or the IP are correct just hit the Ping server button. As long ICMP is enabled on the server it will quickly tell you if there is a server on the other side or not.
+[SMTP Session Tab](https://github.com/georgjf/SMTPtool/wiki/SMTP-Session-Tab)
 
 ## Save message for later
 
