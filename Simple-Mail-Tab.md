@@ -22,6 +22,8 @@ Number of messages of 10 and number of threads 10 will result in 100 messages be
 If you are not sure the host name or the IP are correct just hit the Ping server button. 
 As long ICMP is enabled on the server it will quickly tell you if there is a server on the other side.
 
-System.Net.Mail
+## Preview
 
 ![Simple Mail Tab](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/simpleMailTab.PNG)
+
+System.Net.Mail
