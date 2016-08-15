@@ -25,3 +25,4 @@ The STARTTLS and TLS in general are currently not supported. Sending a STARTTLS 
 
 Currently messages in EML format can only be saved, imported and edited.
 
+SMTP Authentication is not supported.
