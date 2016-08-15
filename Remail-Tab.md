@@ -25,7 +25,7 @@ Changes to any .eml files within one of the mailboxes are monitored. If you add,
 
 ## Keyboard shortcuts
 
-The following shortcuts are supported:
+The following keyboard shortcuts are currently supported:
 
 * **Enter** - open selected message in the default Email program
 * **Ctrl + C** - copy selected message
