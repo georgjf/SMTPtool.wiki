@@ -1,5 +1,3 @@
-## Quick and dirty
-
 The **quickest** and **easiest** way to send a message.
 
 Just type in the host name or the IP of the SMTP server, choose a From and To address and click on send.
@@ -21,6 +19,8 @@ Number of messages of 10 and number of threads 10 will result in 100 messages be
 
 ## Server availability
 
+If you are not sure the host name or the IP are correct just hit the Ping server button. 
+As long ICMP is enabled on the server it will quickly tell you if there is a server on the other side.
 
 System.Net.Mail
 
