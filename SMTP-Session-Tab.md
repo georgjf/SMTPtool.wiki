@@ -5,10 +5,11 @@ To send an SMTP command to the server type in a command into the command line te
 
 ## Quick Commands
 
+The area quick command offers a simple button for a few of the most common SMTP commands. One click and the command is send immediately. 
 
 ## Command History
 
-Every sent command is stored in a list and can be resend by a click, so that there is no need to type in a command twice.
+Every sent command is stored in a list and can be resend by a click. This enables you to quickly send a certain sequence of commands multiple times without the need to type in a command twice.
 
 ## Session in new window
 
