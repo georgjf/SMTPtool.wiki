@@ -20,6 +20,8 @@
 	* Added info about the timepan it takes for a message to be delivered
 
 
+***
+
 
 
 **v3.0 - 25/04/2016**
@@ -32,6 +34,8 @@
 
 
 
+***
+
 
 
 **v2.0 - 12/01/2016**
@@ -41,6 +45,8 @@
 - Exception handling for wrong parameter
 - Loading feedback
 
+
+***
 
 
 
