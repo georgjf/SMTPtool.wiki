@@ -3,7 +3,7 @@ All samples are 100% safe and clean.
 
 
 * [Excel Macro](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20Excel%20Macro.eml) - xlsx file with a macro attached
-* [EICAR test file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/EICAR%20Test.eml)
+* [EICAR test](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/EICAR%20Test.eml) -  text file with the EICAR test string attched
 * [HTML with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20HTML%20JavaScript.eml)
 * [PDF with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20PDF.eml)
 * [Password encrypted zip file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Encrypted%20Zip.eml)
