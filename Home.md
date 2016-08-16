@@ -13,6 +13,7 @@ To find out more about each function have a look at the corresponding wiki pages
 
 The last ten values you are using in the drop down lists for server, from address, to address are consistent among all tabs and are stored in the file _config.xml_ in the main directory. The changes are written as soon as as a message is sent out or a connection to a server is established.
 
+The status bar in the bottom of the main window displays the current version and some additional information. After every startup the tool performs an online lookup to see if a newer version of the tool is available. If yes, the user gets a notification in this bar. 
 
 ## Change log
 
