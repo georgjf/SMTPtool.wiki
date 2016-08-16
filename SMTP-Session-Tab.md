@@ -1,7 +1,7 @@
 ## SMTP command line
 
 This tab features a convention way to test a server directly on SMTP level. Type in an IP or FQDN and hit **Connect**.
-To send an SMTP command to the server type in a command into the command line text field and hit Enter or the Send button.
+To send an SMTP command to the server type in a command into the command line text field and hit the Enter key or click the Send button.
 
 ## Quick Commands
 
