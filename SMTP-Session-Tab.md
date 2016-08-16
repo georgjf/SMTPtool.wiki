@@ -1,4 +1,6 @@
+## SMTP command line
 
+This tab features a convention way to test a server directly on SMTP level. Type in an IP or FQDN and hit **Connect**.
 
 ## Command History
 
