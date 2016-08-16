@@ -3,9 +3,9 @@
 **v4.0 - 20/08/2016**
 
 - New feature: Remail 
-	Import existing .eml messages
-	Edit .eml messages
-	Remail .eml messages
+	* Import existing .eml messages
+	* Edit .eml messages
+	* Remail .eml messages
 - Option to save a sent message to the outbox to send it again 
 - Support for empty senders (in the Remail tab)
 - Moved SMTP console into a separate tab to better separate it from the other functions
