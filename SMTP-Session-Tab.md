@@ -11,7 +11,7 @@ Every sent command is stored in a list and can be resend by a click, so that the
 
 ## Session in new window
 
-Clicking the button 
+Clicking the button New Window opens another separate window with a new connections to the currently selected server.
 This way you can open up as many concurrent connections as you want.
 
 
