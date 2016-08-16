@@ -9,7 +9,13 @@ This tab features a convention way to test a server directly on SMTP level. Type
 
 Every sent command is stored in a list and can be resend by a click, so that there is no need to type in a command twice.
 
-## Open session in new window
+## Session in new window
+
+Clicking the button 
+This way you can open up as many concurrent connections as you want.
+
+
+## Preview
 
 ![Session Tab](https://raw.githubusercontent.com/georgjf/SMTPtool/master/assets/sessionTab.PNG)
 
