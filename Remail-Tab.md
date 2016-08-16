@@ -2,7 +2,7 @@
 
 Select a message from the one of the mailboxes, type in the host name or the IP of the SMTP server, choose a From and To address and hit **Remail**. The log in the bottom of the tab will give you some feedback.
 
-You can find some useful .eml templates [here](https://github.com/georgjf/SMTPtool/wiki/Remail-Templates).
+You can find a collection of useful .eml templates [here](https://github.com/georgjf/SMTPtool/wiki/Remail-Templates).
 
 ## Edit messages
 
