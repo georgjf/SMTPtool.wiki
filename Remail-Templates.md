@@ -8,7 +8,7 @@ All samples are 100% safe and clean.
 * [PDF with JavaScript](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20PDF.eml) -  PDF file with some embedded JavaScript code attached
 * [Encrypted zip](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Encrypted%20Zip.eml) - Password encrypted zip file attached
 * [Exe](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Exe%20file.eml) - exe file attached
-* [Mailshell Junk test string] - Maishell Junk detection test string in the body (https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Junk%20Detection%20Mailshell.eml)
+* [Mailshell Junk test string](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Junk%20Detection%20Mailshell.eml) - Maishell Junk detection test string in the body 
 
 
 Just tell me, if you have ideas about some additional helpful message templates.
