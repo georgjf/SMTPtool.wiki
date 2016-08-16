@@ -20,6 +20,8 @@
 	* Added info about the timepan it takes for a message to be delivered
 
 
+
+
 **v3.0 - 25/04/2016**
 
 - New feature: SMTP console connection
@@ -30,12 +32,16 @@
 
 
 
+
+
 **v2.0 - 12/01/2016**
 
 - Persistent parameter
 - Ping server
 - Exception handling for wrong parameter
 - Loading feedback
+
+
 
 
 **v1.0 - 29/12/2015**
