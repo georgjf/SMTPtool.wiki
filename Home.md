@@ -22,8 +22,8 @@ If you are interested in the development path of the project have a look at the 
 
 ## Limitations
 
-The STARTTLS and TLS in general are currently not supported. Sending a STARTTLS command will terminate the TCP session.
+* The STARTTLS and TLS in general are currently not supported. Sending a STARTTLS command will terminate the TCP session.
 
-Currently you can only import messages in EML format.
+* Currently you can only import messages in EML format.
 
-SMTP Authentication is not supported.
+* SMTP Authentication is not supported.
