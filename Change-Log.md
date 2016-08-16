@@ -14,11 +14,10 @@
 - Minor usability improvements 
 - Improved exception handling
 - Wiki with manual created - https://github.com/georgjf/SMTPtool (have a look)
-
-Implemented Enhancement Requests
-- Multiselect of attachments to delete & delete all attachments at once
-- Drag&drop support for attachments and mails - Thanks Mickey
-- Added info about the timepan it takes for a message to be delivered
+- Implemented Enhancement Requests
+* Multiselect of attachments to delete & delete all attachments at once
+* Drag&drop support for attachments and mails
+* Added info about the timepan it takes for a message to be delivered
 
 
 **v3.0 - 25/04/2016**
