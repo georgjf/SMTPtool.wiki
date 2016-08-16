@@ -1,10 +1,18 @@
 
 
-_asdf_
+All samples are 100% safe and clean.
+
 
 * [Excel Macro attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20Excel%20Macro.eml)
 * [EICAR test file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/EICAR%20Test.eml)
 * [HTML with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20HTML%20JavaScript.eml)
-* [PDF with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20PDF.emll)
+* [PDF with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20PDF.eml)
+* [Password encrypted zip file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Encrypted%20Zip.eml)
+* [Exe file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Exe%20file.eml)
+* [Mailshell Junk test string](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Junk%20Detection%20Mailshell.eml)
+
+
+
+
 
 
