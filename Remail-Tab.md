@@ -4,8 +4,8 @@ Select a message from the one of the mailboxes, type in the host name or the IP 
 
 ## Edit messages
 
-Select one 
-Change, add or remove headers.
+When you select a message its content is automatically loaded into the message view.
+You can then change, add or remove headers or rewrite the whole body. 
 
 To save your changes to the message simply hit the Save button.
 
