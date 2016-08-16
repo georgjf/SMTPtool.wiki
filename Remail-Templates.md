@@ -1,5 +1,4 @@
-
-
+Here you can find some useful sample .eml files which can be reused as remail templates. 
 All samples are 100% safe and clean.
 
 
@@ -12,6 +11,7 @@ All samples are 100% safe and clean.
 * [Mailshell Junk test string](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Junk%20Detection%20Mailshell.eml)
 
 
+Just tell me, if you have ideas about some additional helpful message templates.
 
 
 
