@@ -13,7 +13,7 @@
 - Check online for new version at startup - user gets a notification if a new version is available
 - Minor usability improvements 
 - Improved exception handling
-- Wiki with manual created - https://github.com/georgjf/SMTPtool (have a look)
+- Wiki with manual created
 - Implemented Enhancement Requests
 	* Multiselect of attachments to delete & delete all attachments at once
 	* Drag&drop support for attachments and mails
