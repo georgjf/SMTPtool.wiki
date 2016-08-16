@@ -1,4 +1,7 @@
 Here you can find some useful sample .eml files which can be reused as remail templates. 
+
+Simply right click a template and select save target as.
+
 All samples are 100% safe and clean.
 
 
