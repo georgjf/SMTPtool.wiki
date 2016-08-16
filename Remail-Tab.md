@@ -18,7 +18,7 @@ You have two options to import your own .eml messages into one of the mailboxes:
 
 ## Copy messages
 
-To copy a message make a right click to open up the context menu and click copy. With a click on paste in the context menu the message can be copied in any other mailbox.
+To copy a message make a right click to open up the context menu and choose copy. With a click on paste in the context menu the message can be copied in any other mailbox.
 
 ## Delete messages
 
@@ -26,7 +26,11 @@ Simply select a message and click delete in the context menu. Confirm the operat
 
 ## Rename messages
 
+Choose rename in the context menu and type in the name of the message.
+
 ## Open messages
+
+Double click a message or select open in the context menu to open a message in your default Email Program.
 
 ## Filewatcher
 
