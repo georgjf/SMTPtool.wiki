@@ -2,7 +2,7 @@ Here you can find some useful sample .eml files which can be reused as remail te
 All samples are 100% safe and clean.
 
 
-* [Excel Macro attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20Excel%20Macro.eml)
+* [Excel Macro](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20Excel%20Macro.eml) - xlsx file with a macro attached
 * [EICAR test file attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/EICAR%20Test.eml)
 * [HTML with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20HTML%20JavaScript.eml)
 * [PDF with JavaScript attached](https://raw.githubusercontent.com/georgjf/SMTPtool/master/templates/Active%20Content%20-%20PDF.eml)
